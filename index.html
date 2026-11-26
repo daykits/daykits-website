@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090f">
+  <meta name="description" content="DAYKITS — Your Digital World, One Place. Khám phá các sản phẩm và tài nguyên kỹ thuật số.">
+  <meta property="og:title" content="DAYKITS — Digital Products">
+  <meta property="og:description" content="Your Digital World, One Place.">
+  <meta property="og:type" content="website">
+  <title>DAYKITS — Your Digital World, One Place.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="DAYKITS trang chủ">
+      <span class="brand-mark">D</span><span>DAY<span class="brand-accent">KITS</span><i>.</i></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Điều hướng chính">
+      <a href="#home" class="nav-link active">Trang chủ</a>
+      <a href="#products" class="nav-link">Sản phẩm</a>
+      <a href="#about" class="nav-link">Giới thiệu</a>
+      <a href="#contact" class="nav-link">Liên hệ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" aria-label="Đổi giao diện" title="Đổi giao diện">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42m0-12.72-1.42 1.42m-9.88 9.88-1.42 1.42M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/></svg>
+      </button>
+      <a class="button button-small button-primary header-cta" href="#products">Khám phá <span>↗</span></a>
+      <button class="menu-toggle icon-button" id="menuToggle" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> DIGITAL PRODUCTS PLATFORM</div>
+        <h1>Your Digital World,<br><span class="gradient-text">One Place.</span></h1>
+        <p class="hero-description">Khám phá những công cụ, tài nguyên và sản phẩm kỹ thuật số được tuyển chọn để giúp hành trình sáng tạo của bạn trở nên đơn giản hơn.</p>
+        <div class="hero-actions">
+          <a href="#products" class="button button-primary">Khám phá sản phẩm <span>↗</span></a>
+          <a href="#about" class="button button-ghost">Tìm hiểu thêm <span>↓</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack"><span>D</span><span>K</span><span>+</span></div>
+          <div><strong>Built for curious minds</strong><small>Một không gian cho ý tưởng số</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Minh họa nền tảng DAYKITS">
+        <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
+        <div class="hero-glow"></div>
+        <div class="floating-card card-top"><span class="mini-icon purple">✦</span><div><b>Curated resources</b><small>Made to inspire</small></div><span class="card-check">✓</span></div>
+        <div class="core-card">
+          <div class="core-symbol">D<span>.</span></div>
+          <div class="core-label">DAYKITS</div>
+          <div class="core-caption">DIGITAL UNIVERSE</div>
+          <div class="core-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="floating-card card-bottom"><span class="mini-icon cyan">↗</span><div><b>Explore something new</b><small>Your next idea starts here</small></div></div>
+        <span class="spark spark-one">✳</span><span class="spark spark-two">✦</span><span class="spark spark-three">✧</span>
+      </div>
+    </section>
+
+    <section class="stats section-wrap" aria-label="Điểm nổi bật">
+      <div><strong>01<span>+</span></strong><small>Không gian sáng tạo</small></div>
+      <div><strong>∞</strong><small>Ý tưởng có thể khám phá</small></div>
+      <div><strong>100<span>%</span></strong><small>Tập trung vào trải nghiệm</small></div>
+    </section>
+
+    <section class="products-section section-wrap" id="products">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE COLLECTION</div><h2>Khám phá <span class="gradient-text">sản phẩm.</span></h2><p>Tìm kiếm những tài nguyên phù hợp với nhu cầu của bạn.</p></div>
+        <div class="product-count"><span id="productCount">0</span> sản phẩm</div>
+      </div>
+      <div class="toolbar">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="searchInput" type="search" placeholder="Tìm kiếm sản phẩm..." aria-label="Tìm kiếm sản phẩm">
+          <kbd>/</kbd>
+        </label>
+        <div class="filters" id="categoryFilters" aria-label="Lọc danh mục"></div>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Chưa tìm thấy sản phẩm</h3><p>Thử từ khóa hoặc danh mục khác nhé.</p><button class="button button-ghost" id="resetFilters">Xóa bộ lọc</button></div>
+    </section>
+
+    <section class="feature-section section-wrap" id="about">
+      <div class="feature-panel">
+        <div class="feature-copy"><div class="eyebrow">WHY DAYKITS</div><h2>Mọi thứ bắt đầu<br>từ <span class="gradient-text">một ý tưởng.</span></h2><p>DAYKITS hướng đến một thư viện kỹ thuật số gọn gàng, dễ tiếp cận và hữu ích. Chúng tôi muốn giúp bạn dành ít thời gian tìm kiếm hơn và có thêm thời gian để tạo ra điều tuyệt vời.</p><a href="#contact" class="text-link">Kết nối với DAYKITS <span>↗</span></a></div>
+        <div class="feature-list">
+          <article><span class="feature-icon">✦</span><div><h3>Được tuyển chọn</h3><p>Tập trung vào những tài nguyên có giá trị và dễ sử dụng.</p></div><span class="feature-number">01</span></article>
+          <article><span class="feature-icon">⌘</span><div><h3>Đơn giản, trực quan</h3><p>Trải nghiệm rõ ràng, giúp bạn nhanh chóng tìm thấy thứ cần thiết.</p></div><span class="feature-number">02</span></article>
+          <article><span class="feature-icon">↗</span><div><h3>Luôn phát triển</h3><p>Bộ sưu tập có thể được cập nhật khi có sản phẩm mới.</p></div><span class="feature-number">03</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-card"><div class="eyebrow">LET'S CONNECT</div><h2>Có điều gì muốn<br><span class="gradient-text">chia sẻ?</span></h2><p>Gửi lời nhắn hoặc theo dõi những cập nhật mới từ DAYKITS.</p><a class="button button-primary" id="contactButton" href="mailto:hello@daykits.win">Liên hệ với chúng tôi <span>↗</span></a><div class="contact-orb">D<span>.</span></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="brand" href="#"><span class="brand-mark">D</span><span>DAY<span class="brand-accent">KITS</span><i>.</i></span></a>
+    <p>© <span id="year"></span> DAYKITS. Crafted for the digital curious.</p>
+    <a href="#home" class="back-top">Lên đầu trang ↑</a>
+  </footer>
+
+  <dialog class="product-dialog" id="productDialog">
+    <button class="dialog-close icon-button" id="dialogClose" aria-label="Đóng">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
