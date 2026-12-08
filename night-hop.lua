@@ -100,7 +100,7 @@ if v3 then
 				getKeyButtonText = "GET KEY",
 			}
 
-			AuthUI.getKeyUrl = "https://link4sub.com/8rdcdb84"
+			AuthUI.getKeyUrl = "https://nighthub.site/key?ver=NightHub"
 
 			AuthUI.loadingStageMessages = {
 				"Authorising session",
