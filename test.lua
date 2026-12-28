@@ -1,18 +1,4 @@
 -- deobf by kiendz novahub :https://discord.gg/NsFtNFMvBf
--- [BYPASS 267] Giả mạo key + chặn Kick phía client
-getgenv().SCRIPT_KEY = "FAKE-VALID-KEY-12345"
-getgenv().KeyValid = true
-getgenv().IsKeyValid = true
-
--- Hook Kick để chặn kick phía client
-local oldNamecall
-oldNamecall = hookmetamethod(game, "__namecall", function(self, ...)
-    local method = getnamecallmethod()
-    if method == "Kick" and self == game:GetService("Players").LocalPlayer then
-        return
-    end
-    return oldNamecall(self, ...)
-end)
 local __vm_A, __vm_L, __vm_g, __vm_l, __vm_v = {}, {}, {}, {}, {}
 local function __imul32(a, b)
     a = bit32.band(a, 0xFFFFFFFF)
@@ -139133,7 +139119,7 @@ LotusHub_Main = function(...)
                             elseif _pc == 24100286 then
                                 _C[8][1] = #_R[27]
                                 if _C[8][1] ~= 32 then
-                                    _pc = 1601441
+                                    _pc = 24101275
                                 else
                                     _pc = 24101275
                                 end
